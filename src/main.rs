@@ -12,6 +12,7 @@ return;
 match args[1].as_str() {
 "1" => day1::run(args[2] == "test"),
 "2" => day2::run(args[2] == "test"),
+"3" => day3::run(args[2] == "test"),
 _ => println!("Day not implemented"),
 }
 }
