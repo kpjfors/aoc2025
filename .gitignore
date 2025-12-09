@@ -1,0 +1,36 @@
+# ---- Rust / Cargo ----
+/target/
+/Cargo.lock
+
+# If you want Cargo.lock committed (common for binaries), remove the above line.
+
+# Rust backups
+**/*.rs.bk
+
+# ---- Editor / IDE ----
+#.vscode/        # If you want to keep VS Code settings, comment this out
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+
+.idea/
+*.swp
+*.swo
+
+# ---- MacOS ----
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ---- Logs ----
+*.log
+
+# ---- Advent of Code inputs ----
+# Comment these out if you want to track your real inputs
+inputs/*.txt
+
+# But keep an empty folder in git
+!inputs/.keep
+
+# ---- Other ----
+.env
